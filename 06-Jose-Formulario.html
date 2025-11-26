@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>01-Jose-Formulario</title>
+</head>
+  <body>
+    <form>
+    <h1>Formulario de Preinscripción 2026</h1>
+    <fieldset>
+        <legend><h2>Datos del Estudiante</h2></legend>
+        <h3>Nombres y apellidos</h3>
+        <input type="text" placeholder="Primer nombre" required>
+        <input type="text" placeholder="Segundo nombre (opcional)">
+        <input type="text" placeholder="Primer apellido" required>
+        <input type="text" placeholder="Segundo apellido (opcional)">
+    <h3>Sexo</h3>
+    <input type="radio" id="Hombre" name="contact" required>
+    <label for="Hombre">Hombre</label>
+    <input type="radio" id="Mujer" name="contact" required>
+    <label for="Mujer">Mujer</label>
+    <br>
+    <h3>Fecha de nacimiento</h3>
+    <label for="Ingresafecha"> Fecha de Nacimiento</label>
+    <br>
+    <input type="date" id="Ingresafecha" required>
+    <h3>Código Único de Identidicación (CUI)</h3> 
+    <input type="text" id="IngresaCUI" maxlength="13" placeholder="0000000000000" required>
+    <h3>Código Personal (MINEDUC)</h3>
+    <input type="text" id="IngresaCUI" maxlength="7" placeholder="A000AAA" required>
+    <h3>Establecimiento donde culminará el ciclo básico</h3>
+    <input type="text" placeholder="Ingrese el nombre del establecimiento" required>
+    <h3>Número de teléfono para llamadas</h3>
+    <input type="text" maxlength="8" placeholder="00000000" required>
+    <h3>Número de teléfono para Whatsapp</h3>
+    <input type="text" maxlength="8" placeholder="00000000" required>
+    <h3>Correo electrónico</h3>
+    <input type="email"name="" id="IngresaCorreo" placeholder="Ingresa tu correo" required>
+    <h3>Dirección de residencia</h3>
+    <input type="text" placeholder="Ingrese su dirrección" required>
+    </fieldset>
+
+    <fieldset>
+        <legend><h2>Datos del encargado</h2></legend>
+        <h3>Nombres y Apellidos</h3>
+        <input type="text" placeholder="Primer nombre" required>
+        <input type="text" placeholder="Segundo nombre (opcional)">
+        <input type="text" placeholder="Primer apellido" required>
+        <input type="text" placeholder="Segundo apellido (opcional)">
+         <h3>Sexo</h3>
+    <input type="radio" id="Hombre" name="contact">
+    <label for="Hombre">Hombre</label>
+    <input type="radio" id="Mujer" name="contact">
+    <label for="Mujer">Mujer</label>
+    <br>
+    <h3>Fecha de nacimiento</h3>
+    <label for="Ingresafecha"> Fecha de Nacimiento</label>
+    <br>
+    <input type="date" id="Ingresafecha" required>
+    <h3>Código Único de Identidicación (CUI)</h3>
+    <input type="text" id="IngresaCUI" maxlength="13" placeholder="0000000000000" required>
+    <h3>Parentesco</h3>
+    <input type="radio" name="contact">
+    <label for="Padre">Padre</label>
+    <input type="radio" name="contact">
+    <label for="Madre">Madre</label>
+    <input type="radio" name="contact">
+    <label for="Hermano">Hermano</label>
+    <input type="radio" name="contact">
+    <label for="Hermana">Hermana</label>
+    <input type="radio" name="contact">
+    <label for="Otro">Otro</label>
+    <h3>Número de teléfono para llamadas</h3>
+    <input type="text" maxlength="8" placeholder="00000000" required>
+    <h3>Número de teléfono para Whatsapp</h3>
+    <input type="text" maxlength="8" placeholder="00000000" required>
+    <h3>Correo electrónico</h3>
+    <input type="email"name="" id="IngresaCorreo" placeholder="Ingresa tu correo" required>
+    <h3>Dirección de residencia</h3>
+    <input type="text" placeholder="Ingrese su dirrección" required>
+    </fieldset>
+
+    <fieldset>
+        <legend><h2>Carrera a elegir</h2></legend>
+        <br>
+        <select>
+            <option value="4b">Bachillerato en Construcción</option>
+            <option value="5b">Perito en Desarrollo de Contenido Digital y Software</option>
+        </select>
+        <br>
+        <p>*Bachillerato en Construcción
+        <br>
+        Jornada Matutina
+        <br>
+        *Perito en Desarrollo de Contenido Digital y Software
+        <br>
+        Doble Jornada
+        </p>
+    </fieldset>
+    <br>
+    <input type="checkbox" required> <label for="">Confirmo que todos los datos integrados son verídicos</label>
+    <br>
+    <br>
+    <div>
+        <input type="submit" value="Enviar">
+    </div>
+    </form>
+
+
+    
+    
+</body>
+</html>
